@@ -1,0 +1,20 @@
+{
+  "name": "razdel",
+  "package": "razdel",
+  "version": "1.0.0",
+  "title": "مكتبة razdel — مكتبة razdel للغة APL للغة APL",
+  "description": "مكتبة razdel للغة APL. كلمات عربية للغة APL تلف حزمة razdel.",
+  "entry": "razdel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "razdel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "razdel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-razdel"
+}
